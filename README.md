@@ -28,8 +28,8 @@ Contexto: Projeto Pessoal
       - versão dependente de (script.js e style.css)
 
 ## Imagens
-- Colocar Peça
-<img width="1547" height="945" alt="image" src="https://github.com/user-attachments/assets/fbd2b892-6b94-4d24-b961-8d75764c08f5" />
+- Colocação de Peça
+<img width="1544" height="941" alt="image" src="https://github.com/user-attachments/assets/df876abe-5b4d-4dee-97e3-a8c38cf2806b" />
 
 - (X) Ganha
 <img width="1547" height="943" alt="image" src="https://github.com/user-attachments/assets/a0e92761-9203-47a1-9339-d8ffe824340d" />
