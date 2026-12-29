@@ -3,13 +3,13 @@
 Jogo tradicional do galo em HTML, CSS e JavaScript.
 2 jogadores locais, sem dependência de backend.
 
+> **Contexto:** Projeto Pessoal.
+---
+
 <figure>
    <img width="1547" height="935" alt="Imagem de Tabuleiro do Jogo do Galo (3x3)" src="https://github.com/user-attachments/assets/f6f87f40-7396-43d7-a8fd-8b2422897467" />
    <figcaption><i><b>Figura 1</b> - Tabuleiro do Jogo do Galo (3x3)</i></figcaption>
 </figure><br><br>
-
-Contexto: Projeto Pessoal
-
 
 ## Funcionalidades
 - **Funcionalidade 1:** Fazer jogada vez à vez, colocar (X - jogador 1) e colocar (O - jogador 2).
